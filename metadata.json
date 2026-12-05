@@ -1,0 +1,6 @@
+{
+  "name": "BazarPOS — Offline-First Grocery POS",
+  "description": "Cross-platform offline-first Grocery Shop POS for Android, Windows, and Web with local SQLite storage, immutable stock ledgers, BDT billing, thermal printing, barcode scanning, and Supabase bidirectional cloud sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
